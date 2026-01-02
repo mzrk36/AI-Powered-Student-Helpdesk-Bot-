@@ -1,0 +1,684 @@
+{
+	"intents": [
+		{
+			"content": [
+				{
+					"message": "👋 Hello! Welcome to the Student Helpdesk Assistant.\n\nI’m here to help you with:"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Course details",
+								"action": {
+									"type": "quickReply",
+									"message": "Course details"
+								}
+							},
+							{
+								"name": "Fee structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee structure"
+								}
+							},
+							{
+								"name": "Course duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course duration"
+								}
+							},
+							{
+								"name": "Class timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class timings"
+								}
+							},
+							{
+								"name": "Admission-related questions",
+								"action": {
+									"type": "quickReply",
+									"message": "Admission-related questions"
+								}
+							}
+						]
+					}
+				},
+				{
+					"message": "Please choose an option below"
+				}
+			],
+			"urlPatternList": [],
+			"category": "welcome_event",
+			"name": "Default Welcome Intent",
+			"trainingPhrases": [],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "📘 We currently offer the following courses:\n\n1️⃣ AI & Chatbot Development  \n2️⃣ Web Development  \n3️⃣ Digital Marketing  \n\nPlease select a course to get more information 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "AI & Chatbot Development",
+								"action": {
+									"type": "quickReply",
+									"message": "AI & Chatbot Development"
+								}
+							},
+							{
+								"name": "Web Development",
+								"action": {
+									"type": "quickReply",
+									"message": "Web Development"
+								}
+							},
+							{
+								"name": "Digital Marketing",
+								"action": {
+									"type": "quickReply",
+									"message": "Digital Marketing"
+								}
+							},
+							{
+								"name": "⬅️ Back to Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "⬅️ Back to Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "COURSE DETAILS INTENT",
+			"trainingPhrases": [
+				"Programs offered",
+				"Courses",
+				"What courses do you offer",
+				"Available courses",
+				"Course details"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "🤖 AI & Chatbot Development Course\n\nIn this course, you will learn:\n• Chatbot design & conversation flow\n• Dialogflow & AI assistants\n• API integrations\n• Real-world chatbot projects\n\nThis course is ideal for beginners and developers.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Course Duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Duration"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "AI & Chatbot Development – Details",
+			"trainingPhrases": [
+				"AI & Chatbot Development",
+				"AI chatbot course",
+				"Chatbot development",
+				"AI course"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "🤖 AI & Chatbot Development Course\n\nIn this course, you will learn:\n• Chatbot design & conversation flow\n• Dialogflow & AI assistants\n• API integrations\n• Real-world chatbot projects\n\nThis course is ideal for beginners and developers.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Course Duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Duration"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "AI & Chatbot Development – Details",
+			"trainingPhrases": [
+				"AI & Chatbot Development",
+				"AI chatbot course",
+				"Chatbot development",
+				"AI course"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "💻 Web Development Course\n\nIn this course, you will learn:\n• HTML, CSS, JavaScript\n• Frontend & backend basics\n• Responsive website design\n• Real-world web projects\n\nThis course is suitable for beginners.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Course Duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Duration"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Web Development – Details",
+			"trainingPhrases": [
+				"Web Development"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "📊 Digital Marketing Course\n\nIn this course, you will learn:\n• Social media marketing\n• Facebook & Google ads\n• Content strategy\n• Lead generation techniques\n\nPerfect for students and business owners.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Course Duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Duration"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Digital Marketing – Details",
+			"trainingPhrases": [
+				"Digital Marketing"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "⏳ Course Duration Details\n\nHere is the duration of each course:\n\n🤖 AI & Chatbot Development: 3 Months  \n💻 Web Development: 4 Months  \n📊 Digital Marketing: 2 Months  \n\nAll courses include hands-on projects and practical training.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Course Details",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Details"
+								}
+							},
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Course Duration",
+			"trainingPhrases": [
+				"Course Duration",
+				"course duration"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "🕒 Class Timings & Schedule\n\nWe offer flexible class timings:\n\n🌅 Morning Batch: 10:00 AM – 12:00 PM  \n🌆 Evening Batch: 6:00 PM – 8:00 PM  \n\n📍 Modes available:\n• Online classes  \n• Onsite classes  \n\nChoose any options below >"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Course Details",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Details"
+								}
+							},
+							{
+								"name": "Fee Structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee Structure"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Class Timings",
+			"trainingPhrases": [
+				"Class Timings"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "📝 Hi! I can help you. Please click the link below to submit your question:  \n  \nOur team will get back to you shortly. ✅"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Send your Question Here",
+								"action": {
+									"type": "link",
+									"url": "https://docs.google.com/forms/d/e/1FAIpQLSdReTnCf0I7crGmKtpgIx4x05gijdATp5DUbHmAH4WcJ4s9EQ/viewform?usp=publish-editor"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Ask a Question",
+			"trainingPhrases": [
+				"Ask a Question",
+				"Admission-related questions"
+			],
+			"webhookKey": "",
+			"functionKey": "",
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "💰 Course Fee Structure\n\nHere are the fees for our courses:\n\n🤖 AI & Chatbot Development: PKR 15,000  \n💻 Web Development: PKR 12,000  \n📊 Digital Marketing: PKR 10,000  \n\nThe fee can be paid in easy installments.\n\nWhat would you like to do next? 👇"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Course Details",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Details"
+								}
+							},
+							{
+								"name": "Course Duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course Duration"
+								}
+							},
+							{
+								"name": "Class Timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class Timings"
+								}
+							},
+							{
+								"name": "Ask a Question",
+								"action": {
+									"type": "quickReply",
+									"message": "Ask a Question"
+								}
+							},
+							{
+								"name": "Main Menu",
+								"action": {
+									"type": "quickReply",
+									"message": "Main Menu"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Fee Structure",
+			"trainingPhrases": [
+				"Fee Structure"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		},
+		{
+			"content": [
+				{
+					"message": "👋 Hello! Welcome to the Student Helpdesk Assistant.\n\nI’m here to help you with:"
+				},
+				{
+					"message": "",
+					"platform": "kommunicate",
+					"metadata": {
+						"contentType": "300",
+						"templateId": "11",
+						"payload": [
+							{
+								"name": "Course details",
+								"action": {
+									"type": "quickReply",
+									"message": "Course details"
+								}
+							},
+							{
+								"name": "Fee structure",
+								"action": {
+									"type": "quickReply",
+									"message": "Fee structure"
+								}
+							},
+							{
+								"name": "Course duration",
+								"action": {
+									"type": "quickReply",
+									"message": "Course duration"
+								}
+							},
+							{
+								"name": "Class timings",
+								"action": {
+									"type": "quickReply",
+									"message": "Class timings"
+								}
+							},
+							{
+								"name": "Admission-related questions",
+								"action": {
+									"type": "quickReply",
+									"message": "Admission-related questions"
+								}
+							}
+						]
+					}
+				}
+			],
+			"urlPatternList": [],
+			"category": "intent",
+			"name": "Main Manu",
+			"trainingPhrases": [
+				"⬅️ Back to Menu",
+				"Main Menu",
+				"hello",
+				"hi"
+			],
+			"languageCode": "en",
+			"userInformation": "",
+			"prompt": ""
+		}
+	],
+	"webhooks": {},
+	"functions": {
+		"custom-code-xditd": {
+			"name": "Custom Code",
+			"body": "student_name",
+			"enabled": true,
+			"functionKey": "custom-code-xditd"
+		}
+	},
+	"languageCodes": [
+		"en"
+	],
+	"contextEnabled": true,
+	"aiPlatform": "smartreply",
+	"intentClassification": "openai",
+	"functionAPIGateway": {
+		"url": "https://dvdvkhbswg.execute-api.us-east-1.amazonaws.com/default/AgentInline",
+		"version": "prod_v1"
+	}
+}
